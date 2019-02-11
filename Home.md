@@ -1,3 +1,2 @@
 # NNACS wiki
-* Russian description
-* English description
+* [Russian documentation](https://github.com/evlad/nnacs/wiki/Russian-documentation)
