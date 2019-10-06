@@ -297,7 +297,7 @@ inout 1 1
 
 ![f1]
 
-[f1] http://chart.apis.google.com/chart?cht=tx&chl=W^*(z)=\left\{{A\atop\;B}}{C\atop\;D}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=W^*(z)=\left\{{A\atop\;B}}{C\atop\;D}
 
 Файл формата .cof, описывающий эту передаточную функцию, представлен ниже:
 ```ini
