@@ -35,6 +35,32 @@ linear 1 ; Output layer activation function type and output dimension
 
 ![NARMA neural network model training](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_model_training.png)
 
+Задержанные сигналы на входе могут быть взяты с произвольной задержкой, которая задается в файле .nn в строках, помеченных Input delays и Output delays. Например, на схеме ниже изображена NARMA-модель, заданная для векторного x и векторного y в общем виде так:
+
+![f3]
+
+![NARMA neural network model with custom delays](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_delays_model_details.png)
+
+Нейронная сеть для такой модели будет иметь следующее описание:
+
+```ini
+;NeuCon NeuralNet 1.1
+[NeuralNet Controller]
+; Neural network architecture definition
+2 3 ; Number of inputs and their repeat factor
+4 ; Output repeat factor on the input
+0 ; Feedback depth
+... ; Hidden layers
+linear 2 ; Output layer activation function type and output dimension
+; Input delays:
+0
+2
+6
+; Output delays:
+1
+3
+```
+
 ## Модель NARMA с обратной связью
 Формат файла также предполагает возможность описания нейросети с обратной связью. При этом возможна комбинация с NARMA моделью. Структура нейросети (включая обратную связь, которая является внешней по отношению к структуре нейросети) представлена ниже:
 
@@ -70,5 +96,8 @@ linear 1 ; Output layer activation function type and output dimension
 
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y(k),...,y(k-3)\right\)
+
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x(k),x(k-2),x(k-6),y(k-1),y(k-3)\right\)
+
 
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y(k),...,y(k-2),\hat{y}(k)\right\)
