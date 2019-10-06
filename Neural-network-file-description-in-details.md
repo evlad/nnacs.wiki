@@ -37,7 +37,7 @@ linear 1 ; Output layer activation function type and output dimension
 
 Задержанные сигналы на входе могут быть взяты с произвольной задержкой, которая задается в файле .nn в строках, помеченных Input delays и Output delays. Например, на схеме ниже изображена NARMA-модель, заданная для векторного x и векторного y в общем виде так:
 
-![f3]
+![f2]
 
 ![NARMA neural network model with custom delays](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_delays_model_details.png)
 
@@ -66,7 +66,7 @@ linear 2 ; Output layer activation function type and output dimension
 
 ![NARMA neural network model with feedback link](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_feedback_model_details.png)
 
-Описание в файле для такой структуры описывается следующими полями заголовка файла .nn:
+Описание такой структуры задается следующими полями заголовка файла .nn:
 
 ```ini
 ;NeuCon NeuralNet 1.1
@@ -86,18 +86,17 @@ tanh 1 ; Output layer activation function type and output dimension
 1
 2
 ```
-Модель NARMA с обратными связями соответствует следующему представлению:
+Описанная модель NARMA с обратными связями соответствует следующему представлению:
 
-![f2]
+![f3]
 
 Обучение и использование такой модели для заданного объекта проводится по схеме:
 
 ![NARMA neural network model training iwth feedback link](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_feedback_model_training.png)
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y(k),...,y(k-3)\right\)
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y_1}(k%2B1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y_1(k),...,y_1(k-3)\right\)
 
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x(k),x(k-2),x(k-6),y(k-1),y(k-3)\right\)
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x(k),x(k-2),x(k-6),y(k-1),y(k-3)\right\)
 
-
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y(k),...,y(k-2),\hat{y}(k)\right\)
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y_1}(k%2B1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y_1(k),...,y_1(k-2),\hat{y_1}(k)\right\)
