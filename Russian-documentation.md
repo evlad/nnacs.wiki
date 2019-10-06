@@ -224,9 +224,9 @@ linear 1
 передаточную функцию в виде произвольной цепочки сумм и произведений полиномиальных
 дробей, заданных своими коэффициентами. Пример описания в файле .tf передаточной функции
 
-![f1]
+![formula_tf]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=P^*(z)=3.4\frac{z}{z-1.5}
+[formula_tf]: http://chart.apis.google.com/chart?cht=tx&chl=P^*(z)=3.4\frac{z}{z-1.5}
 
 ![Transfer function](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/formula_tf.png)
 
@@ -292,6 +292,11 @@ inout 1 1
 объектов, меняющих передаточную функцию в некоторые моменты времени, а также нелинейных
 объектов, реализованных внешними модулями. Рассмотрим в качестве примера нестационарный
 объект, реализующий следующую передаточную функцию:
+
+![formula_cof]
+
+[formula_cof]: http://chart.apis.google.com/chart?cht=tx&chl=W^*(z)=\left\{\array[ll]A\&0\le\;t<151\\B\&151\le\;t\le\;\inf\right.
+
 
 ![Combined function](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/formula_cof.png)
 
