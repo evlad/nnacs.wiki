@@ -11,7 +11,7 @@
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=W^*(z)=\left\{{A\atop\\;B}{C\atop\\;D}\right\.
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=W^*(z)=\left.{A\atop\\;B}{C\atop\\;D}\right\}
 
 # Введение
 Одной из распространенных областей применения искусственных нейронных сетей в
