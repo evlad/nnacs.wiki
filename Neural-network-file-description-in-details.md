@@ -14,7 +14,17 @@
 2 3 ; Number of inputs and their repeat factor
 4 ; Output repeat factor on the input
 0 ; Feedback depth
-...
+... ; Hidden layers
+linear 1 ; Output layer
+; Input delays:
+0
+1
+2
+; Output delays:
+0
+1
+2
+3
 ```
 
 Модель NARMA при этом соответствует следующему представлению:
@@ -39,7 +49,16 @@
 2 3 ; Number of inputs and their repeat factor
 3 ; Output repeat factor on the input
 1 ; Feedback depth
-...
+... ; Hidden layers
+linear 1 ; Output layer
+; Input delays:
+0
+1
+2
+; Output delays:
+0
+1
+2
 ```
 Модель NARMA с обратными связями соответствует следующему представлению:
 
