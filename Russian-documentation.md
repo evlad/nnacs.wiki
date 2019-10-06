@@ -228,8 +228,6 @@ linear 1
 
 [formula_tf]: http://chart.apis.google.com/chart?cht=tx&chl=P^*(z)=3.4\frac{z}{z-1.5}
 
-![Transfer function](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/formula_tf.png)
-
 приводится ниже:
 ```ini
 ;NeuCon transfer 1.0
@@ -295,7 +293,7 @@ inout 1 1
 
 ![formula_cof]
 
-[formula_cof]: http://chart.apis.google.com/chart?cht=tx&chl=W^*(z)=\left\{{0.7\frac{z%2B0.1}{z-0.63}\atop\;3.5\frac{0.1z^2%2B0.3}{z^2%2B0.4z%2B0.8}}{0\le\;t%3C151\atop\;151\le\;t\le\;\infty}\right.
+[formula_cof]: http://chart.apis.google.com/chart?cht=tx&chl=W^*(z)=\left\{{0.7\frac{z%2B0.1}{z-0.63}\atop\\;3.5\frac{0.1z^2%2B0.3}{z^2%2B0.4z%2B0.8}}{0\le\\;t%3C151\atop\\;151\le\\;t\le\\;\infty}\right.
 
 
 ![Combined function](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/formula_cof.png)
