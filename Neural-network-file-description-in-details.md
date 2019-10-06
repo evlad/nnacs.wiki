@@ -76,7 +76,7 @@ linear 2 ; Output layer activation function type and output dimension
 3 ; Output repeat factor on the input
 1 ; Feedback depth
 ... ; Hidden layers
-linear 1 ; Output layer activation function type and output dimension
+tanh 1 ; Output layer activation function type and output dimension
 ; Input delays:
 0
 1
