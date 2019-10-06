@@ -1,3 +1,6 @@
+# Описание файла нейросети .nn
+
+## Модель NARMA
 Файл с описанием нейросети обладает возможностями задания не только структуры самой сети, но и способа её подключения в прикладную систему. В частности, имеется возможность описать нелинейную модель АРСС (NARMA) непосредственно в файле .nn:
 
 ![NARMA neural network model](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_model_details.png)
@@ -22,6 +25,7 @@
 
 ![NARMA neural network model training](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_model_training.png)
 
+## Модель NARMA с обратной связью
 Формат файла также предполагает возможность описания нейросети с обратной связью. При этом возможна комбинация с NARMA моделью. Структура нейросети (включая обратную связь, которая является внешней по отношению к структуре нейросети) представлена ниже:
 
 ![NARMA neural network model with feedback link](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_feedback_model_details.png)
