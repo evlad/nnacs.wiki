@@ -50,6 +50,6 @@
 ![NARMA neural network model training iwth feedback link](https://github.com/evlad/nnacs/blob/master/_wiki_pictures/ru/nn_nnacs_narma_feedback_model_training.png)
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k\+1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y(k),...,y(k-3)\right\)
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y(k),...,y(k-3)\right\)
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k\+1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y(k),...,y(k-2),\hat{y}(k)\right\)
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\hat{y}(k%2B1)=\\mathcal{N}\left\(x_1(k),x_2(k),x_1(k-1),x_2(k-1),x_1(k-2),x_2(k-2),y(k),...,y(k-2),\hat{y}(k)\right\)
