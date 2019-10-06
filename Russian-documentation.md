@@ -182,15 +182,13 @@ linplant_tf = plant.tf
 2 ; Number of hidden layers
 7 ; Hidden layer
 5 ; Hidden layer
-linear 1
-; Output layer
+linear 1 ; Output layer activation function type and output dimension
 ; Input delays:
 0
 ; Output delays:
 ; Neural network:
-; Layer #0
+; Layer #0 (3 inputs, 7 neurons)
 0.0233222
-(3 inputs, 7 neurons)
 ; Neuron #0 (bias / weights):
 -0.0147649
 0.137889
