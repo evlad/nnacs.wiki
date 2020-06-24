@@ -14,7 +14,7 @@
 ```
 NNACSSYSDIR=C:\NNACS
 NNACSUSERDIR=C:\labworks
-'''
+```
 
 Пакет NNACS готов к использованию!
 
